@@ -1,7 +1,9 @@
 # Sample User Journey (fictional bakery)
 
 **User:** Mia, a busy parent ordering a birthday cake on her phone during a work break
+
 **Goal:** Order a cake for Saturday week
+
 **Slice:** Online Ordering
 
 | Step | User goal | Action | System response | Decision or problem | Error state |
