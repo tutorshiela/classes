@@ -1,7 +1,8 @@
 # Sample Wireframe Annotation (fictional bakery)
 
-*(In your submission, the wireframe image sits above notes like these.)*
+<img width="1680" height="1002" alt="wireframe 1 example" src="https://github.com/user-attachments/assets/7cbb3cfa-edb8-4ac4-8674-2f5216e6fc66" />
 
+*(In your submission, the wireframe image sits above notes like these.)*
 - **Screen name:** Order, step 2 of 4: Your details
 - **Purpose:** Collect the customer's name, phone number and any allergy note before they choose a date.
 - **Phone layout:** One column. A progress label ("Step 2 of 4") sits at the top. Fields are stacked. A "Back" link and a full-width "Next" button sit at the bottom.
@@ -14,8 +15,9 @@
 - **Content:** The allergy note field has a short helper line: "Tell us about any allergies so we can keep your cake safe."
 - **Accessibility note:** Each field has a visible label above it. Errors appear under the field in text with an icon, not in colour only. Tab order follows the visual order: Name, Phone, Allergy note, Back, Next.
 
+
+
 - **Example Screenshot on Desktop View**
-<img width="1000" height="570" alt="wireframe 1 example" src="https://github.com/user-attachments/assets/815eeb7c-9c43-485d-901a-d6d65b6a19aa" />
 <img width="1000" height="570" alt="wireframe 2 example with annotation" src="https://github.com/user-attachments/assets/a8b492e2-3d0e-437c-86c9-ee7c4b9d4b9d" />
 
 - **Example Screenshot on Mobile View**
