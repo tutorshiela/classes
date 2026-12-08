@@ -27,6 +27,24 @@ You will use GitHub for every assessment milestone. This guide covers just what 
    git --version
    ```
 
+## Optional but recommended: get your free student benefits (GitHub Education)
+
+If you are enrolled in a diploma or degree, you can apply to **GitHub Education** and get extras for free while you study. These include the **GitHub Student Developer Pack** (free tools and trials from partner companies) and a free student plan for **GitHub Copilot**. The exact offers change, so check what is available when you apply.
+
+**How to apply (about 10 minutes, then a wait)**
+
+1. **Create your GitHub account first.** Use one personal account. Your school email can only be used for one application.
+2. **Add and verify your school email** under **Settings → Emails**. GitHub sends a link to that address. Click it.
+3. **Start the application** at <https://github.com/settings/education/benefits>. Choose **Student**.
+4. **Prove you are enrolled.** Your verified school email may be enough. If not, upload clear, **dated** proof such as a student ID showing the current year, or an enrolment letter. Your name should match your GitHub profile.
+5. **Wait for the result.** Approval can take from a few hours to several days, and the benefits can take a little longer to switch on. **Apply in Week 1, not the week something is due.** Don't pay for any plan while you wait.
+
+GitHub re-checks your eligibility every month, so you may be asked to renew.
+
+**If you're rejected:** check that your school email is verified, that your proof is readable and shows today's year, and that you haven't used the same school email on another GitHub account. Still stuck? Ask your tutor.
+
+> **AI tools and this course:** Copilot is an AI tool. If you use it (or any AI) for assessed work, follow the course AI rules on Moodle and record it in your AI log ([templates/ai-log.md](../templates/ai-log.md)). Having access to a tool doesn't mean it is allowed for every task.
+
 *Prefer clicking to typing?* VS Code and GitHub Desktop both do the same things with buttons. The ideas are identical.
 
 ## The everyday loop
