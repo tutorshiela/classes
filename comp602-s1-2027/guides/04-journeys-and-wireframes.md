@@ -24,6 +24,40 @@ A wireframe is a simple sketch of a screen: layout and function first, colour an
 4. **Keep it grey and simple.** Boxes for images, lines for text.
 5. **Show where things go:** navigation, headings, forms, buttons, messages.
 
+### Start from a template (and make it yours)
+
+You don't have to begin with a blank page. You can use a **pre-defined template or wireframe kit**, then **revise it to fit your own project idea**. Professional designers do this all the time. What matters is that the final screens clearly belong to **your client** and **your journey**.
+
+**Where to find templates**
+
+- **Figma Community:** search for "wireframe kit", "low fidelity wireframe" or "mobile UI kit", then duplicate one into your own file.
+- **Penpot:** it has free libraries and templates you can copy.
+- **This repository:** [templates/](../templates/) has starting points for journeys, annotations and your rationale.
+- **An AI draft:** you can ask an AI tool for a first layout. Treat it exactly like a template.
+
+Check that the template's licence lets you reuse it. Most free ones do, but they usually ask you to credit the author.
+
+**How to revise a template: use this checklist**
+
+1. **Keep only what you need.** Delete screens, sections and components that your slice doesn't use.
+2. **Replace every placeholder.** Swap in real words from your client interviews. No "Lorem ipsum", no other business's names.
+3. **Match your journey.** Each screen should be a step in your user journey. If a screen isn't, remove it or change it.
+4. **Apply your team style guide.** Use your colours, fonts and spacing, not the template's.
+5. **Check phone and desktop.** Make sure the layout still works at both sizes.
+6. **Check accessibility.** Look at labels, contrast, focus and alt text again. Templates are often not accessible.
+7. **Rename your layers and pages** so a teammate can find things.
+8. **Record it in your log.** Note the template name, author, link and what you changed ([templates/ai-log.md](../templates/ai-log.md)).
+
+**Signs the template hasn't been revised enough**
+
+- Placeholder text or someone else's brand is still showing
+- Features your client never asked for
+- Screens that don't connect to your journey
+- It looks nothing like your team's style guide
+- Your rationale can't explain why the layout suits **your** users
+
+In your design rationale, say what you started from and why you changed it. That is good evidence of your own thinking.
+
 ### Sizes to show
 
 | Layout | Approximate width |
